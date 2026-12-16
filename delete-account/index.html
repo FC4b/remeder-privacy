@@ -65,7 +65,7 @@
 <main>
 
 <h1>Delete your Remeder account</h1>
-<p class="meta">Remeder · app.remeder.mobile · Last updated 11 December 2026</p>
+<p class="meta">Remeder · app.remeder.mobile · Last updated 16 December 2026</p>
 
 <p>This page explains how to delete your Remeder account and everything stored with it, what is removed, and what to do if you can no longer sign in.</p>
 
@@ -84,9 +84,15 @@
 </ol>
 <p>The wipe starts immediately and cannot be cancelled once confirmed. From that moment no device can add new data to the account, even if it is still signed in elsewhere.</p>
 
+<h2 id="plus">If you have Remeder Plus</h2>
+<div class="safety">
+  <p><strong>Check that your subscription is cancelled.</strong> Remeder Plus is billed by Google Play. When your account is deleted, Remeder asks Google Play to stop renewing each subscription it has on record for your account. The app warns you before you delete when what it knows says a subscription may still be running, or when it cannot tell. Uninstalling the app does not cancel it.</p>
+  <p>Even if no warning appears, open <a href="https://play.google.com/store/account/subscriptions" rel="noopener">Google Play Subscriptions</a>, signed in with the Google account you paid with, and check that Remeder Plus is cancelled. You can cancel it there yourself, before or after deleting your account. Refunds follow Google Play's policies; for help, write to <a href="mailto:support@remeder.app">support@remeder.app</a>.</p>
+</div>
+
 <h2>If you can no longer sign in</h2>
 <p>If you have uninstalled the app, lost access to your email address, or cannot complete the steps above, email <a href="mailto:privacy@remeder.app">privacy@remeder.app</a> from the address on the account and ask for deletion.</p>
-<p>We will confirm your request, verify that the address matches the account, and complete the deletion. Expect a reply within 30 days. Do not send your password — we will never ask for it.</p>
+<p>We will confirm your request, verify that the address matches the account, and complete the deletion. Expect a reply within 30 days. Do not send your password — we will never ask for it. If you have Remeder Plus, cancel it in <a href="https://play.google.com/store/account/subscriptions" rel="noopener">Google Play Subscriptions</a> as well; the deletion asks Google Play to stop it renewing too.</p>
 
 <h2>What is deleted</h2>
 <div class="wrap">
@@ -101,6 +107,7 @@
   <tr><td>People you shared with someone, and the invitations you sent, with any note on them</td><td>Deleted, and removed from the lists of the accounts you shared them with</td></tr>
   <tr><td>Access someone else gave you to a person, with your name and email on it</td><td>Deleted from their account, which notes that access ended because an account was deleted</td></tr>
   <tr><td>Your phone's notification token</td><td>Deleted</td></tr>
+  <tr><td>Your plan, its coded billing identifier, any Plus given to you by hand, and Remeder's own records of your Google Play purchases</td><td>Deleted, after Remeder asks Google Play to stop the subscription renewing. Google Play keeps its own record (see below).</td></tr>
   <tr><td>Reminders queued on your device</td><td>Cancelled and cleared</td></tr>
   <tr><td>Settings and cached data on the device</td><td>Cleared when you sign out or uninstall</td></tr>
 </table>
@@ -110,7 +117,8 @@
 <p>A record that the account was deleted is kept indefinitely. It contains no medical data and no personal details beyond the internal account identifier. We keep it because it is what continues to refuse writes from a device whose sign-in token outlived the account, and because those identifiers are never reused.</p>
 <p>If someone shared a person with you and you recorded doses for them, those dose records stay in that person's history, under your name. They are part of someone else's medication record, which belongs to the account that keeps it.</p>
 <p>Remeder's server keeps ordinary request logs, which Google Cloud deletes after 30 days.</p>
-<p>Nothing else is retained. Remeder has no advertising, analytics, or crash-reporting services, so there is no copy of your data with a third party to delete separately. Ordinary infrastructure backups age out on their normal cycle and are not used to restore deleted accounts.</p>
+<p>If Google Play does not confirm stopping a subscription, Remeder keeps, apart from your account, that purchase's token, a hash of it, which subscription it is, and when to try again. The record is set to expire 7 days after the deletion and is removed at the next clean-up after that, or sooner once the cancellation goes through. The server's log of a failed attempt can name your account and is deleted after 30 days with the other request logs.</p>
+<p>Nothing else is retained by Remeder. Remeder has no separate analytics or crash-reporting service. Two things are held by Google under its own policies, not with your Remeder account, so deleting the account does not delete them: Google Play's record of a Remeder Plus purchase, and, on the free plan, what Google's ad software collected about your phone and how the app and its ads were used, including diagnostics such as crash logs — never your health records (see the <a href="https://fc4b.github.io/remeder-privacy/#ads">Privacy Policy</a>). You can delete your phone's advertising ID in its settings. Ordinary infrastructure backups age out on their normal cycle and are not used to restore deleted accounts.</p>
 
 <h2>Deleting part of your data instead</h2>
 <p>You do not have to delete the whole account to remove something. Inside the app you can delete an individual medicine, a whole course, or an entire profile, and each is removed straight away. Profile details can also be edited at any time.</p>
