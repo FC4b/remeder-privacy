@@ -1,13 +1,13 @@
-Legal pages for the Remeder Android app.
+Remeder's legal pages moved to https://remeder.app on 17 December 2026.
 
-| Page | URL |
+Every page here only forwards to its new address, because older builds of
+the app and links already shared point here:
+
+| Old address | Forwards to |
 | --- | --- |
-| Privacy policy | https://fc4b.github.io/remeder-privacy/ |
-| Terms of service | https://fc4b.github.io/remeder-privacy/terms/ |
-| Account deletion | https://fc4b.github.io/remeder-privacy/delete-account/ |
+| https://fc4b.github.io/remeder-privacy/ | https://remeder.app/privacy/ (keeps the `#` part) |
+| https://fc4b.github.io/remeder-privacy/terms/ | https://remeder.app/terms/ |
+| https://fc4b.github.io/remeder-privacy/delete-account/ | https://remeder.app/delete-account/ |
+| https://fc4b.github.io/remeder-privacy/invite/<code> (`404.html`) | https://remeder.app/invite/<code> |
 
-The account deletion URL is the one Play asks for from an app that offers
-account creation, so it has to keep resolving.
-
-Source of truth for all three lives in the private app repo under
-`docs/legal/`; this repo is the deployment. Edit there, copy here.
+Edit the pages in `FC4b/remeder-site`, not here.
